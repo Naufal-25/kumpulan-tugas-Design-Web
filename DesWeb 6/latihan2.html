@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>jQuery</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <style>
+    body { 
+      text-align: center; 
+      margin-top: 100px; 
+    }
+  </style>
+</head>
+<body>
+    <h2 id="tanggal">Hari, Tanggal Bulan Tahun</h2>
+    <h1 id="jam">00.00.00</h1>
+    <button id="start">START/STOP</button>
+
+  <script>
+    $(function() {
+      let timer = null;
+
+      function duaAngka(n) {
+        return String(n).padStart(2, '0');
+      }
+
+      function updateWaktu() {
+        const now = new Date();
+        $('#tanggal').text(now.toLocaleDateString("id-ID", {
+            dateStyle: "full"
+        }));
+        $('#jam').text(now.toLocaleTimeString("id-ID"));
+      }
+
+      $('#start').on('click', function() {
+        if (timer === null) {
+          updateWaktu();
+          timer = setInterval(updateWaktu, 1000);
+        } else {
+          clearInterval(timer);
+          timer = null;
+        }
+      });
+    });
+  </script>
+</body>
+</html>

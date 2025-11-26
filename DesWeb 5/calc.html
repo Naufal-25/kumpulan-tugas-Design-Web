@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kalkulator Sederhana</title>
+</head>
+<body>
+  <h1>Kalkulator Sederhana</h1>
+  <script>
+    function tambah(a, b) {
+      return a + b;
+    }
+    function kurang(a, b) {
+      return a - b;
+    }
+    function kali(a, b) {
+      return a * b;
+    }
+    function bagi(a, b) {
+      if (b === 0) {
+        return "Tidak bisa dibagi 0!";
+      }
+      return a / b;
+    }
+
+    let input1 = prompt("Masukkan angka pertama:");
+    let input2 = prompt("Masukkan angka kedua:");
+    let operasi = prompt("Pilih operasi (+, -, *, /):");
+
+    let angka1 = parseFloat(input1);
+    let angka2 = parseFloat(input2);
+    let hasil;
+
+    switch (operasi) {
+      case '+':
+        hasil = tambah(angka1, angka2);
+        break;
+      case '-':
+        hasil = kurang(angka1, angka2);
+        break;
+      case '*':
+        hasil = kali(angka1, angka2);
+        break;
+      case '/':
+        hasil = bagi(angka1, angka2);
+        break;
+      default:
+        hasil = "Operasi tidak dikenal!";
+    }
+
+    alert("Hasil: " + hasil);
+  </script>
+</body>
+</html>

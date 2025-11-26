@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Praktikum Bootstrap</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel = "stylesheet" type = "text/css" href = "main.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<body>
+    <nav class="navbar navbar-expand-md">
+        <a class="navbar-brand" href="#">Logo</a>
+        <button class="navbar-toggler navbar-dark" type="button" data-toggle="collapse" data-target="#main-navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="main-navigation">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="header container-fluid">
+        <div class="overlay"></div>
+        <div class="description">
+            <h1>Welcome Monke</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. A cumque beatae incidunt odit, vitae rerum aperiam explicabo repudiandae officia earum ex, magni ab natus facilis nobis nihil voluptas ratione? Adipisci!</p>
+            <button class="btn btn-outline-secondary btn-lg">* Monke Noises *</button>
+        </div>
+    </header>
+    <div class="container features">
+        <div class="row">
+            <div class="col-lg-4 col-md-4 col-sm-12">
+                <h3 class="feature-title">Monke Gud</h3>
+                <img src="yes.jpeg" class="imgfluid">
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nihil deserunt numquam harum expedita placeat earum velit iusto, iure debitis amet, delectus iste, unde assumenda recusandae aperiam fuga. Voluptatibus, illo id!</p>
+            </div>
+            <div class="col-lg-4 col-md-4 col-sm-12">
+                <h3 class="feature-title">Jamal</h3>
+                <img src="jamal.png" class="imgfluid">
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quia esse excepturi temporibus fuga. Nam, voluptas nihil. Aliquam ipsum non totam. Dolorem reiciendis id, illo minus mollitia quisquam a placeat consequuntur.</p>
+            </div>
+            <div class="col-lg-4 col-md-4 col-sm-12">
+                <h3 class="feature-title">Monke Together Now!!</h3>
+                <div class="form-group">
+                    <input type="text" class="form-control" placeholder="Name" name="">
+                </div>
+                <div class="form-group">
+                    <input type="email" class="form-control" placeholder="Email Address" name="email">
+                </div>
+                <div class="form-group">
+                    <textarea class="form-control" rows="4"></textarea>
+                </div>
+                <input type="submit" class="btn btn-secondary btn-block" value="Send" name="">
+            </div>
+        </div>
+    </div>
+</body>
+</html>
